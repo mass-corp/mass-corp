@@ -1,56 +1,984 @@
 [
   {
-    "id": "p-01",
-    "name": "Mass-Amoxicillin 500",
-    "category": "antibiotics",
-    "imagePath": "assets/products/amoxicillin-500.png",
-    "composition": "Amoxicillin Trihydrate BP equivalent to Amoxicillin 500mg",
-    "packaging": "Alu-Alu Blister Pack / 10 &times; 10 Box matrix configuration",
-    "indications": "Indicated for systemic infections involving respiratory tract, genitourinary tracts, dermatological layer structures, and urgent ENT bacterial pathogens."
+    "id": "biotic-z",
+    "name": "BIOTIC Z",
+    "displayName": "BIOTIC Z Dry Syrup",
+    "form": "Dry Syrup",
+    "formSlug": "dry-syrup",
+    "category": "Nutraceuticals",
+    "categorySlug": "nutraceuticals",
+    "intro": "Zinc gluconate with prebiotics and probiotics oral suspension",
+    "summary": "Orange-flavoured dry syrup with zinc gluconate, multiple probiotic strains and fructo-oligosaccharide (FOS).",
+    "compositionTitle": "Composition transcribed from supplied product artwork",
+    "composition": [
+      {
+        "name": "Lactobacillus casei",
+        "amount": "2.5 billion CFU"
+      },
+      {
+        "name": "Bifidobacterium breve",
+        "amount": "2.5 billion CFU"
+      },
+      {
+        "name": "Lactobacillus acidophilus",
+        "amount": "2.5 billion CFU"
+      },
+      {
+        "name": "Bifidobacterium longum",
+        "amount": "2.5 billion CFU"
+      },
+      {
+        "name": "Bifidobacterium infantis",
+        "amount": "2.5 billion CFU"
+      },
+      {
+        "name": "Bifidobacterium bifidum",
+        "amount": "2.5 billion CFU"
+      },
+      {
+        "name": "Streptococcus thermophilus",
+        "amount": "4.0 billion CFU"
+      },
+      {
+        "name": "Zinc gluconate",
+        "amount": "20 mg"
+      },
+      {
+        "name": "Fructo-oligosaccharide (FOS)",
+        "amount": "25 mg"
+      }
+    ],
+    "facts": [
+      {
+        "label": "Dosage form",
+        "value": "Dry syrup"
+      },
+      {
+        "label": "Pack information",
+        "value": "12 g / 60 mL, as printed on supplied artwork"
+      },
+      {
+        "label": "Flavour",
+        "value": "Orange"
+      }
+    ],
+    "dataNotes": [
+      {
+        "type": "warning",
+        "title": "Composition panel discrepancy",
+        "text": "One supplied ingredient-summary panel separately prints “Lactobacillus acidophilus 417 mg”, while the detailed brochure lists Lactobacillus acidophilus as 2.5 billion CFU. The gallery shows the supplied packshot and summary panel; the detailed brochure values are transcribed in the composition table. Confirm the current approved composition and label with Wonderment before professional or commercial use."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "assets/products/biotic-z/packshot.webp",
+        "alt": "BIOTIC Z dry-syrup carton and bottle",
+        "caption": "BIOTIC Z dry-syrup carton and bottle"
+      },
+      {
+        "src": "assets/products/biotic-z/composition-panel.webp",
+        "alt": "BIOTIC Z ingredient summary panel",
+        "caption": "BIOTIC Z ingredient summary panel"
+      }
+    ],
+    "sourceUrl": "https://wonderment.ltd/product/biotic-z/",
+    "sourceLabel": "View BIOTIC Z on Wonderment",
+    "partnerName": "Wonderment",
+    "dataSource": "Mass Corporation-supplied product images and brochure; partner listing"
   },
   {
-    "id": "p-02",
-    "name": "Mass-Azithromycin 500",
-    "category": "antibiotics",
-    "imagePath": "assets/products/azithromycin-500.png",
-    "composition": "Azithromycin Dihydrate USP equivalent to Azithromycin 500mg anhydrous base",
-    "packaging": "Waterproof solid blister card strips / 3 &times; 6 Box array",
-    "indications": "Advanced macrolide variant addressing community-acquired pneumonia flare-ups, secure soft-tissue microbial tracks, and complex urethritis indications."
+    "id": "calcitrate",
+    "name": "CALCITRATE",
+    "displayName": "CALCITRATE Tablet",
+    "form": "Tablet",
+    "formSlug": "tablet",
+    "category": "Nutraceuticals",
+    "categorySlug": "nutraceuticals",
+    "intro": "Calcium citrate malate · Calcitriol · Zinc sulphate · Magnesium oxide",
+    "summary": "A calcium and mineral combination; the supplied product artwork lists four composition entries with quantities.",
+    "compositionTitle": "Composition as printed on supplied product artwork",
+    "composition": [
+      {
+        "name": "Calcium citrate malate",
+        "amount": "1100 mg"
+      },
+      {
+        "name": "Calcitriol",
+        "amount": "60 mcg"
+      },
+      {
+        "name": "Zinc sulphate",
+        "amount": "20 mg"
+      },
+      {
+        "name": "Magnesium oxide",
+        "amount": "100 mg"
+      }
+    ],
+    "facts": [
+      {
+        "label": "Dosage form",
+        "value": "Tablet"
+      },
+      {
+        "label": "Pack information",
+        "value": "2 × 15 tablets"
+      }
+    ],
+    "dataNotes": [
+      {
+        "type": "info",
+        "title": "Brand-name presentation",
+        "text": "Wonderment’s product listing uses “CALCITRATE”, while the supplied carton and composition artwork visually prints “CALCITRAT”. The catalogue follows the partner listing title and retains the packaging images as supplied."
+      },
+      {
+        "type": "info",
+        "title": "Source of specifications",
+        "text": "The ingredient strengths and 2 × 15 tablet presentation are transcribed from the product images and brochure supplied by Mass Corporation. Check the current approved pack for the definitive label."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "assets/products/calcitrate/packshot.webp",
+        "alt": "CALCITRATE carton and blister packaging",
+        "caption": "CALCITRATE carton and blister packaging"
+      },
+      {
+        "src": "assets/products/calcitrate/carton-front.webp",
+        "alt": "CALCITRATE tablet carton",
+        "caption": "CALCITRATE tablet carton"
+      },
+      {
+        "src": "assets/products/calcitrate/composition-panel.webp",
+        "alt": "CALCITRATE ingredient summary panel",
+        "caption": "CALCITRATE ingredient summary panel"
+      }
+    ],
+    "sourceUrl": "https://wonderment.ltd/product/calcitrate-tablet/",
+    "sourceLabel": "View CALCITRATE on Wonderment",
+    "partnerName": "Wonderment",
+    "dataSource": "Mass Corporation-supplied product images and brochure; partner listing"
   },
   {
-    "id": "p-03",
-    "name": "Cof-Clear Expectorant",
-    "category": "syrups",
-    "imagePath": "assets/products/cof-clear.png",
-    "composition": "Ambroxol Hydrochloride BP 15mg per individual 5ml volumetric dose",
-    "packaging": "100ml / Amber high-density pharmaceutical PET bottle containing child-proof closure sealing",
-    "indications": "Secretolytic treatment course alleviating acute airway mucus blockages within chronic inflammatory bronchopneumonia pathways."
+    "id": "neurofort",
+    "name": "NEUROFORT",
+    "displayName": "NEUROFORT Tablet",
+    "form": "Tablet",
+    "formSlug": "tablet",
+    "category": "Nutraceuticals",
+    "categorySlug": "nutraceuticals",
+    "intro": "Niacinamide · B vitamins · Potassium iodide · Magnesium · Manganese · Zinc sulphate",
+    "summary": "A B-vitamin and mineral tablet; the supplied product artwork provides a nine-item composition panel.",
+    "compositionTitle": "Composition transcribed from supplied product artwork",
+    "composition": [
+      {
+        "name": "Niacinamide",
+        "amount": "10 mg"
+      },
+      {
+        "name": "Vitamin B1",
+        "amount": "1.4 mg"
+      },
+      {
+        "name": "Vitamin B2",
+        "amount": "1.6 mg"
+      },
+      {
+        "name": "Vitamin B6",
+        "amount": "2 mg"
+      },
+      {
+        "name": "Vitamin B12",
+        "amount": "12 mcg"
+      },
+      {
+        "name": "Potassium iodide",
+        "amount": "10 mcg"
+      },
+      {
+        "name": "Magnesium",
+        "amount": "20 mg"
+      },
+      {
+        "name": "Manganese",
+        "amount": "2 mg"
+      },
+      {
+        "name": "Zinc sulphate",
+        "amount": "20 mg"
+      }
+    ],
+    "facts": [
+      {
+        "label": "Dosage form",
+        "value": "Tablet"
+      },
+      {
+        "label": "Pack information",
+        "value": "2 × 15 tablets"
+      }
+    ],
+    "dataNotes": [
+      {
+        "type": "warning",
+        "title": "Partner-page description mismatch",
+        "text": "The current Wonderment web listing repeats BIOTIC Z’s zinc/prebiotic/probiotic oral-solution description under the NEUROFORT Tablet title. This profile therefore uses the NEUROFORT composition panel in the product artwork supplied by Mass Corporation instead of repeating that conflicting web copy. Verify the formula against the current approved pack."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "assets/products/neurofort/packshot.webp",
+        "alt": "NEUROFORT carton and blister packaging",
+        "caption": "NEUROFORT carton and blister packaging"
+      },
+      {
+        "src": "assets/products/neurofort/carton-front.webp",
+        "alt": "NEUROFORT tablet carton",
+        "caption": "NEUROFORT tablet carton"
+      },
+      {
+        "src": "assets/products/neurofort/composition-panel.webp",
+        "alt": "NEUROFORT ingredient summary panel",
+        "caption": "NEUROFORT ingredient summary panel"
+      }
+    ],
+    "sourceUrl": "https://wonderment.ltd/product/neurofort-tablet/",
+    "sourceLabel": "View NEUROFORT on Wonderment",
+    "partnerName": "Wonderment",
+    "dataSource": "Mass Corporation-supplied product images and brochure; partner listing"
   },
   {
-    "id": "p-04",
-    "name": "Paracet-Mass Oral Suspension",
-    "category": "syrups",
-    "imagePath": "assets/products/paracet-suspension.png",
-    "composition": "Paracetamol BP 120mg / 5ml stabilized formulation",
-    "packaging": "60ml Glass container with calibrated precision measuring tool set included",
-    "indications": "Rapid pediatric antipyretic control targeting fast viral pyrexia mitigation and mild-to-moderate pediatric pain tracking parameters."
+    "id": "super-d3",
+    "name": "SUPER D3",
+    "displayName": "SUPER D3 Dry Syrup",
+    "form": "Dry Syrup",
+    "formSlug": "dry-syrup",
+    "category": "Nutraceuticals",
+    "categorySlug": "nutraceuticals",
+    "intro": "Cholecalciferol (Vitamin D3) 2,000 IU",
+    "summary": "Orange-flavoured dry syrup; the supplied composition panel states 2,000 IU of Vitamin D3 per 5 mL of reconstituted suspension.",
+    "compositionTitle": "Composition as printed on supplied product artwork",
+    "composition": [
+      {
+        "name": "Cholecalciferol (Vitamin D3)",
+        "amount": "2000 IU per 5 mL of reconstituted suspension"
+      }
+    ],
+    "facts": [
+      {
+        "label": "Dosage form",
+        "value": "Dry syrup"
+      },
+      {
+        "label": "Pack information",
+        "value": "5 g / 30 mL, as printed on supplied artwork"
+      },
+      {
+        "label": "Flavour",
+        "value": "Orange"
+      }
+    ],
+    "dataNotes": [
+      {
+        "type": "info",
+        "title": "Source of specifications",
+        "text": "The Vitamin D3 strength and pack presentation are transcribed from the product composition panel and packaging images supplied by Mass Corporation. Reconstitution and administration directions are not reproduced here; refer to the current approved pack insert and label."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "assets/products/super-d3/packshot.webp",
+        "alt": "SUPER D3 dry-syrup carton and bottle",
+        "caption": "SUPER D3 dry-syrup carton and bottle"
+      },
+      {
+        "src": "assets/products/super-d3/carton.webp",
+        "alt": "SUPER D3 product carton",
+        "caption": "SUPER D3 product carton"
+      },
+      {
+        "src": "assets/products/super-d3/composition-panel.webp",
+        "alt": "SUPER D3 Vitamin D3 composition panel",
+        "caption": "SUPER D3 Vitamin D3 composition panel"
+      }
+    ],
+    "sourceUrl": "https://wonderment.ltd/product/super-d3-dry-syrup/",
+    "sourceLabel": "View SUPER D3 on Wonderment",
+    "partnerName": "Wonderment",
+    "dataSource": "Mass Corporation-supplied product images and brochure; partner listing"
   },
   {
-    "id": "p-05",
-    "name": "Mass-Check Malaria Pf/Pv Combo",
-    "category": "devices",
-    "imagePath": "assets/products/malaria-kit.png",
-    "composition": "Colloidal Gold Immunochromatographic Lateral Flow Assay Membrane Assembly",
-    "packaging": "Individual foil-wrapped testing cassettes / Pack distribution sizing contains 25 kits with assay buffers",
-    "indications": "In-vitro operational tracking detection mapping Plasmodium falciparum HRP-II indicators alongside Plasmodium vivax specific lactate dehydrogenase."
+    "id": "wondergold",
+    "name": "WONDERGOLD",
+    "displayName": "WONDERGOLD Tablet",
+    "form": "Tablet",
+    "formSlug": "tablet",
+    "category": "Nutraceuticals",
+    "categorySlug": "nutraceuticals",
+    "intro": "Multivitamin · Multimineral · Ginkgo biloba · Omega-3 · Coenzyme Q10",
+    "summary": "A multivitamin and multimineral tablet with Ginkgo biloba, Omega-3 fatty acid and Coenzyme Q10.",
+    "compositionTitle": "Full composition transcribed from supplied product brochure",
+    "composition": [
+      {
+        "name": "Omega-3 fatty acid",
+        "amount": "20 mg"
+      },
+      {
+        "name": "Coenzyme Q10",
+        "amount": "10 mg"
+      },
+      {
+        "name": "Ginkgo biloba",
+        "amount": "10 mg"
+      },
+      {
+        "name": "Vitamin A (as acetate)",
+        "amount": "2000 IU"
+      },
+      {
+        "name": "Vitamin E",
+        "amount": "10 mg"
+      },
+      {
+        "name": "Vitamin K",
+        "amount": "55 mcg"
+      },
+      {
+        "name": "Vitamin C (coated)",
+        "amount": "20 mg"
+      },
+      {
+        "name": "Thiamine mononitrate",
+        "amount": "1.5 mg"
+      },
+      {
+        "name": "Riboflavin",
+        "amount": "1.5 mg"
+      },
+      {
+        "name": "Niacinamide",
+        "amount": "23 mg"
+      },
+      {
+        "name": "Pyridoxine hydrochloride",
+        "amount": "3.1 mg"
+      },
+      {
+        "name": "Beta-carotene (10% powder)",
+        "amount": "1000 mcg"
+      },
+      {
+        "name": "Cyanocobalamin",
+        "amount": "2.5 mcg"
+      },
+      {
+        "name": "Biotin",
+        "amount": "30 mcg"
+      },
+      {
+        "name": "Calcium pantothenate",
+        "amount": "5 mg"
+      },
+      {
+        "name": "Folic acid",
+        "amount": "0.3 mg"
+      },
+      {
+        "name": "Chromium picolinate",
+        "amount": "50 mcg"
+      },
+      {
+        "name": "Copper sulphate",
+        "amount": "2 mg"
+      },
+      {
+        "name": "Iodine (as potassium iodide)",
+        "amount": "150 mcg"
+      },
+      {
+        "name": "Manganese sulphate",
+        "amount": "4 mg"
+      },
+      {
+        "name": "Zinc sulphate monohydrate",
+        "amount": "17 mg"
+      }
+    ],
+    "facts": [
+      {
+        "label": "Dosage form",
+        "value": "Tablet"
+      },
+      {
+        "label": "Pack information",
+        "value": "2 × 15 tablets"
+      }
+    ],
+    "dataNotes": [
+      {
+        "type": "info",
+        "title": "Source of specifications",
+        "text": "The complete ingredient list and strengths are transcribed from the detailed product panel supplied by Mass Corporation. Confirm current approved labelling before relying on the information for professional or commercial use."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "assets/products/wondergold/packshot.webp",
+        "alt": "WONDERGOLD carton and blister packaging",
+        "caption": "WONDERGOLD carton and blister packaging"
+      },
+      {
+        "src": "assets/products/wondergold/carton-front.webp",
+        "alt": "WONDERGOLD tablet carton",
+        "caption": "WONDERGOLD tablet carton"
+      },
+      {
+        "src": "assets/products/wondergold/composition-panel.webp",
+        "alt": "WONDERGOLD ingredient summary panel",
+        "caption": "WONDERGOLD ingredient summary panel"
+      }
+    ],
+    "sourceUrl": "https://wonderment.ltd/product/wondergold-tablet/",
+    "sourceLabel": "View WONDERGOLD on Wonderment",
+    "partnerName": "Wonderment",
+    "dataSource": "Mass Corporation-supplied product images and brochure; partner listing"
   },
   {
-    "id": "p-06",
-    "name": "Gluco-Mass Test Strips Ver-IV",
-    "category": "devices",
-    "imagePath": "assets/products/gluco-strips.png",
-    "composition": "FAD-Dependent Glucose Dehydrogenase biosensor enzyme enzyme binding matrices",
-    "packaging": "Vial storage setup housing 50 testing units with integrated moisture desiccants",
-    "indications": "Quantitative diagnostics analyzing capillary whole blood volumes helping diabetic parameters management systems."
+    "id": "k-dbon",
+    "name": "K-Dbon",
+    "displayName": "K-Dbon Tablet",
+    "form": "Tablet",
+    "formSlug": "tablet",
+    "category": "Nutraceuticals",
+    "categorySlug": "nutraceuticals",
+    "intro": "Calcium carbonate (coral calcium) · Vitamin D3 · Vitamin K2 (MK-7)",
+    "summary": "A three-component tablet combining calcium carbonate with vitamins D3 and K2 (menaquinone-7). The ingredient strengths and 3 × 10 tablet presentation are transcribed from the supplied carton artwork.",
+    "compositionTitle": "Composition as printed on the supplied carton",
+    "composition": [
+      {
+        "name": "Calcium carbonate (coral calcium)",
+        "amount": "500 mg"
+      },
+      {
+        "name": "Vitamin D3 (as cholecalciferol)",
+        "amount": "1,000 IU"
+      },
+      {
+        "name": "Menaquinone-7 (Vitamin K2)",
+        "amount": "75 mcg"
+      }
+    ],
+    "facts": [
+      {
+        "label": "Dosage form",
+        "value": "Tablet"
+      },
+      {
+        "label": "Pack size",
+        "value": "3 × 10 tablets"
+      }
+    ],
+    "dataNotes": [
+      {
+        "type": "info",
+        "title": "Product specifications",
+        "text": "Ingredient strengths and the 3 × 10 tablet presentation are reproduced from the product carton. Refer to the current approved pack for definitive specifications."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "assets/products/k-dbon/packshot.webp",
+        "alt": "K-Dbon tablet carton supplied by JT Drugs & Nutraceuticals",
+        "caption": "K-Dbon carton — 3 × 10 tablets"
+      }
+    ],
+    "partnerName": "JT Drugs & Nutraceuticals",
+    "dataSource": "JT Drugs & Nutraceuticals product-details text and carton image supplied by Mass Corporation"
+  },
+  {
+    "id": "baby-growth",
+    "name": "Baby Growth",
+    "displayName": "Baby Growth Pediatric Drops & Syrup",
+    "form": "Pediatric drops / syrup",
+    "formSlug": "pediatric-drops-syrup",
+    "category": "Nutraceuticals",
+    "categorySlug": "nutraceuticals",
+    "intro": "Multivitamins · Multiminerals · L-Lysine · Folic acid",
+    "summary": "A pediatric nutritional product line described in two presentations in the supplied material: strawberry-flavoured pediatric drops and a 100 mL syrup. The ingredient lists are kept separate because the source describes different composition groupings for each presentation.",
+    "compositionTitle": "Composition by presentation",
+    "composition": [],
+    "presentations": [
+      {
+        "name": "Pediatric drops",
+        "compositionTitle": "Ingredients listed for pediatric drops",
+        "composition": [
+          {
+            "name": "Multivitamins",
+            "amount": "Amount not stated"
+          },
+          {
+            "name": "Multiminerals",
+            "amount": "Amount not stated"
+          },
+          {
+            "name": "L-Lysine",
+            "amount": "Amount not stated"
+          },
+          {
+            "name": "Folic acid",
+            "amount": "Amount not stated"
+          }
+        ],
+        "facts": [
+          {
+            "label": "Pack size",
+            "value": "60 mL (as printed on supplied carton)"
+          },
+          {
+            "label": "Flavour",
+            "value": "Strawberry"
+          }
+        ]
+      },
+      {
+        "name": "Syrup",
+        "compositionTitle": "Ingredients listed for syrup (per 5 mL; individual quantities not supplied)",
+        "composition": [
+          {
+            "name": "L-Lysine (fortified)",
+            "amount": "Quantity not stated"
+          },
+          {
+            "name": "Protein",
+            "amount": "Quantity not stated"
+          },
+          {
+            "name": "Vitamins",
+            "amount": "Types and quantities not stated"
+          },
+          {
+            "name": "Iron",
+            "amount": "Quantity not stated"
+          },
+          {
+            "name": "Folic acid",
+            "amount": "Quantity not stated"
+          },
+          {
+            "name": "Minerals",
+            "amount": "Types and quantities not stated"
+          }
+        ],
+        "facts": [
+          {
+            "label": "Pack size",
+            "value": "100 mL (as stated in the supplied product information)"
+          }
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "label": "Product line",
+        "value": "Pediatric nutritional formulation"
+      },
+      {
+        "label": "Available presentations",
+        "value": "Pediatric drops and syrup"
+      }
+    ],
+    "dataNotes": [
+      {
+        "type": "info",
+        "title": "Available presentations",
+        "text": "The gallery image shows the 60 mL strawberry-flavoured pediatric drops. A separate 100 mL syrup presentation is also described in the product information."
+      },
+      {
+        "type": "info",
+        "title": "Ingredient quantities",
+        "text": "Individual ingredient quantities are not stated for the listed drops and syrup ingredients; no strengths have been inferred."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "assets/products/baby-growth/packshot.webp",
+        "alt": "Baby Growth pediatric drops strawberry-flavoured carton supplied by JT Drugs & Nutraceuticals",
+        "caption": "Baby Growth pediatric drops — 60 mL, strawberry flavour"
+      }
+    ],
+    "partnerName": "JT Drugs & Nutraceuticals",
+    "dataSource": "JT Drugs & Nutraceuticals product-details text and supplied Baby Growth carton image",
+    "detailSections": [
+      {
+        "title": "Storage and handling",
+        "paragraphs": [
+          "Store in a cool, dry place below 30°C, away from direct sunlight and heat. Keep the cap closed securely after use and keep out of reach of children.",
+          "Do not use after the stated expiry date."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nv-protex",
+    "name": "NV-Protex",
+    "displayName": "NV-Protex Capsules",
+    "form": "Capsule",
+    "formSlug": "capsule",
+    "category": "Nutraceuticals",
+    "categorySlug": "nutraceuticals",
+    "intro": "Niacinamide · B vitamins · Potassium iodide · Magnesium · Manganese · Zinc & copper",
+    "summary": "A neurotropic vitamin-and-mineral capsule containing B-complex vitamins, niacinamide and selected minerals. Composition is shown per capsule as stated in the supplied JT Drugs & Nutraceuticals product information.",
+    "compositionTitle": "Composition per capsule",
+    "composition": [
+      {
+        "name": "Niacinamide",
+        "amount": "10 mg"
+      },
+      {
+        "name": "Vitamin B1 (thiamine mononitrate)",
+        "amount": "1.4 mg"
+      },
+      {
+        "name": "Vitamin B2 (riboflavin)",
+        "amount": "1.6 mg"
+      },
+      {
+        "name": "Vitamin B6 (pyridoxine HCl)",
+        "amount": "2 mg"
+      },
+      {
+        "name": "Vitamin B12 (cyanocobalamin)",
+        "amount": "12 mcg"
+      },
+      {
+        "name": "Potassium iodide",
+        "amount": "10 mg"
+      },
+      {
+        "name": "Magnesium",
+        "amount": "20 mg"
+      },
+      {
+        "name": "Manganese",
+        "amount": "2 mg"
+      },
+      {
+        "name": "Zinc & copper",
+        "amount": "20 mg combined; individual quantities not stated"
+      }
+    ],
+    "facts": [
+      {
+        "label": "Dosage form",
+        "value": "Capsule"
+      },
+      {
+        "label": "Pack size",
+        "value": "3 × 10 capsules (30 capsules)"
+      },
+      {
+        "label": "Category stated by supplier",
+        "value": "Neurotropic vitamin & mineral supplement"
+      }
+    ],
+    "dataNotes": [
+      {
+        "type": "info",
+        "title": "Ingredient quantities",
+        "text": "Zinc and copper are listed together as a combined 20 mg amount. Individual quantities are not separately stated."
+      },
+      {
+        "type": "info",
+        "title": "Precautions",
+        "text": "The product information advises physician consultation during pregnancy or lactation and not exceeding the recommended amount. Check the current approved label for complete precautions."
+      }
+    ],
+    "detailSections": [
+      {
+        "title": "Storage",
+        "paragraphs": [
+          "Store in a cool, dry place, protected from light and moisture. Keep out of reach of children."
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "assets/products/nv-protex/packshot.webp",
+        "alt": "NV-Protex capsule carton supplied by JT Drugs & Nutraceuticals",
+        "caption": "NV-Protex capsule carton — 3 × 10 capsules"
+      }
+    ],
+    "partnerName": "JT Drugs & Nutraceuticals",
+    "dataSource": "JT Drugs & Nutraceuticals product-details text and supplied NV-Protex carton image"
+  },
+  {
+    "id": "ostevia-pro",
+    "name": "Ostevia-Pro",
+    "displayName": "Ostevia-Pro Film-Coated Tablets",
+    "form": "Film-coated tablet",
+    "formSlug": "tablet",
+    "category": "Nutraceuticals",
+    "categorySlug": "nutraceuticals",
+    "intro": "Glucosamine HCl · Chondroitin sulphate · MSM · Vitamin D3 · Curcumin · Hyaluronic acid · Type II collagen",
+    "summary": "A multi-ingredient film-coated tablet formulation combining glucosamine, chondroitin, methylsulfonylmethane (MSM), vitamin D3, curcumin, hyaluronic acid and undenatured type II collagen.",
+    "compositionTitle": "Composition per film-coated tablet",
+    "composition": [
+      {
+        "name": "Glucosamine HCl",
+        "amount": "750 mg"
+      },
+      {
+        "name": "Chondroitin sulphate",
+        "amount": "200 mg"
+      },
+      {
+        "name": "Methylsulfonylmethane (MSM)",
+        "amount": "500 mg"
+      },
+      {
+        "name": "Vitamin D3",
+        "amount": "1,000 IU"
+      },
+      {
+        "name": "Curcumin (95%)",
+        "amount": "50 mg"
+      },
+      {
+        "name": "Hyaluronic acid",
+        "amount": "20 mg"
+      },
+      {
+        "name": "Type II collagen (undenatured)",
+        "amount": "20 mg"
+      }
+    ],
+    "facts": [
+      {
+        "label": "Dosage form",
+        "value": "Film-coated tablet"
+      },
+      {
+        "label": "Pack size",
+        "value": "3 × 10 tablets"
+      }
+    ],
+    "dataNotes": [
+      {
+        "type": "info",
+        "title": "Product specifications",
+        "text": "The composition strengths are stated per film-coated tablet. The 3 × 10 tablet pack is shown on the supplied carton."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "assets/products/ostevia-pro/packshot.webp",
+        "alt": "Ostevia-Pro film-coated tablet carton supplied by JT Drugs & Nutraceuticals",
+        "caption": "Ostevia-Pro carton — 3 × 10 tablets"
+      }
+    ],
+    "partnerName": "JT Drugs & Nutraceuticals",
+    "dataSource": "JT Drugs & Nutraceuticals product-details text and supplied Ostevia-Pro carton image"
+  },
+  {
+    "id": "femoq-pro",
+    "name": "FemoQ-Pro",
+    "displayName": "FemoQ-Pro Capsules",
+    "form": "Capsule",
+    "formSlug": "capsule",
+    "category": "Nutraceuticals",
+    "categorySlug": "nutraceuticals",
+    "intro": "Myo-inositol · NAC · Coenzyme Q10 · Vitamin E · Selenium · L-arginine",
+    "summary": "A multi-ingredient capsule containing myo-inositol, N-acetylcysteine (NAC), coenzyme Q10, vitamin E, selenium and L-arginine.",
+    "compositionTitle": "Composition per capsule",
+    "composition": [
+      {
+        "name": "Myo-inositol",
+        "amount": "400 mg"
+      },
+      {
+        "name": "N-acetylcysteine (NAC)",
+        "amount": "150 mg"
+      },
+      {
+        "name": "Coenzyme Q10",
+        "amount": "50 mg"
+      },
+      {
+        "name": "Vitamin E",
+        "amount": "200 IU"
+      },
+      {
+        "name": "Selenium",
+        "amount": "100 mcg"
+      },
+      {
+        "name": "L-arginine",
+        "amount": "100 mg"
+      }
+    ],
+    "facts": [
+      {
+        "label": "Dosage form",
+        "value": "Capsule"
+      },
+      {
+        "label": "Pack size",
+        "value": "3 × 10 capsules"
+      }
+    ],
+    "dataNotes": [
+      {
+        "type": "info",
+        "title": "Precautions and tolerability",
+        "text": "Physician consultation is advised during pregnancy or lactation, and long-term use should be medically supervised. The supplied information notes that mild gastric discomfort or nausea may occasionally occur. Confirm precautions against the current approved label."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "assets/products/femoq-pro/packshot.webp",
+        "alt": "FemoQ-Pro capsule carton supplied by JT Drugs & Nutraceuticals",
+        "caption": "FemoQ-Pro capsule carton — 3 × 10 capsules"
+      }
+    ],
+    "partnerName": "JT Drugs & Nutraceuticals",
+    "dataSource": "JT Drugs & Nutraceuticals product-details text and supplied FemoQ-Pro carton image"
+  },
+  {
+    "id": "d-growth",
+    "name": "D-Growth",
+    "displayName": "D-Growth Syrup",
+    "form": "Syrup",
+    "formSlug": "syrup",
+    "category": "Nutraceuticals",
+    "categorySlug": "nutraceuticals",
+    "intro": "Vitamin D3 · Calcium citrate · Zinc · Magnesium",
+    "summary": "A pediatric syrup formulation combining vitamin D3, calcium citrate, zinc and magnesium. Composition is provided per 5 mL in the supplied product information and is also printed on the carton.",
+    "compositionTitle": "Composition per 5 mL",
+    "composition": [
+      {
+        "name": "Vitamin D3 (cholecalciferol)",
+        "amount": "600 IU"
+      },
+      {
+        "name": "Calcium citrate",
+        "amount": "250 mg"
+      },
+      {
+        "name": "Zinc",
+        "amount": "5 mg"
+      },
+      {
+        "name": "Magnesium",
+        "amount": "25 mg"
+      }
+    ],
+    "facts": [
+      {
+        "label": "Dosage form",
+        "value": "Syrup"
+      },
+      {
+        "label": "Pack size",
+        "value": "100 mL"
+      },
+      {
+        "label": "Pack accessory",
+        "value": "Measuring cup included (as shown on carton)"
+      }
+    ],
+    "dataNotes": [
+      {
+        "type": "warning",
+        "title": "Contraindications",
+        "text": "The supplied product information lists hypercalcemia, vitamin D toxicity and hypersensitivity to any component as contraindications. Confirm these statements against the current approved label and package insert."
+      }
+    ],
+    "detailSections": [
+      {
+        "title": "Storage",
+        "paragraphs": [
+          "The supplied information states to store below 30°C, protect from direct light and keep out of reach of children."
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "assets/products/d-growth/packshot.webp",
+        "alt": "D-Growth pediatric syrup carton supplied by JT Drugs & Nutraceuticals",
+        "caption": "D-Growth syrup carton — 100 mL, with measuring cup"
+      }
+    ],
+    "partnerName": "JT Drugs & Nutraceuticals",
+    "dataSource": "JT Drugs & Nutraceuticals product-details text and supplied D-Growth carton image"
+  },
+  {
+    "id": "choli-200k",
+    "name": "CHOLI-200K",
+    "displayName": "CHOLI-200K Soft Gelatin Capsules",
+    "form": "Soft gelatin capsule",
+    "formSlug": "capsule",
+    "category": "Nutraceuticals",
+    "categorySlug": "nutraceuticals",
+    "intro": "Cholecalciferol (Vitamin D3) · 200,000 IU",
+    "summary": "A high-strength Vitamin D3 soft gelatin capsule. The supplied carton states 200,000 IU per capsule and an 8-capsule pack.",
+    "compositionTitle": "Composition per soft gelatin capsule",
+    "composition": [
+      {
+        "name": "Cholecalciferol (Vitamin D3)",
+        "amount": "200,000 IU"
+      },
+      {
+        "name": "Excipients",
+        "amount": "Quantity sufficient (q.s.)"
+      }
+    ],
+    "facts": [
+      {
+        "label": "Dosage form",
+        "value": "Soft gelatin capsule"
+      },
+      {
+        "label": "Strength",
+        "value": "200,000 IU per capsule"
+      },
+      {
+        "label": "Pack size",
+        "value": "8 capsules"
+      }
+    ],
+    "dataNotes": [
+      {
+        "type": "warning",
+        "title": "High-dose preparation",
+        "text": "This is a high-dose Vitamin D3 preparation and is not intended for routine daily supplementation. Dose and interval must be determined by a physician according to vitamin D status and clinical circumstances."
+      },
+      {
+        "type": "warning",
+        "title": "Contraindications and precautions",
+        "text": "The supplied information lists hypercalcemia, hypercalciuria, hypervitaminosis D and vitamin D hypersensitivity as contraindications. It advises caution in renal impairment, kidney stones, hyperparathyroidism, sarcoidosis and concurrent calcium or vitamin D supplementation, and medical advice during pregnancy or lactation. Confirm against the approved package insert."
+      },
+      {
+        "type": "info",
+        "title": "Adverse effects noted in the supplied information",
+        "text": "Excessive use may cause nausea, vomiting, constipation, excessive thirst, frequent urination, hypercalcemia or renal impairment."
+      }
+    ],
+    "detailSections": [
+      {
+        "title": "Storage",
+        "paragraphs": [
+          "The supplied information states to store below 25°C in a dry place protected from light. Keep out of reach of children."
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "assets/products/choli-200k/packshot.webp",
+        "alt": "CHOLI-200K Vitamin D3 soft gelatin capsule carton supplied by JT Drugs & Nutraceuticals",
+        "caption": "CHOLI-200K carton — 8 soft gelatin capsules"
+      }
+    ],
+    "partnerName": "JT Drugs & Nutraceuticals",
+    "dataSource": "JT Drugs & Nutraceuticals product-details text and supplied CHOLI-200K carton image"
   }
 ]
